@@ -1,0 +1,53 @@
+{
+  "_meta": {
+    "description": "Number words and currency labels used to spell amounts in Indian style. Shared by the Python package and the JS package (js/src/words.json must stay identical; a test enforces this).",
+    "source": "Indian numbering system (lakh = 1,00,000; crore = 1,00,00,000) as used by RBI / banks for cheques; Hindi numerals per standard Hindi (Kendriya Hindi Nideshalaya spelling conventions)",
+    "last_verified": "2026-11-27",
+    "version": "1"
+  },
+  "en": {
+    "position": "prefix",
+    "ones": ["Zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve", "Thirteen", "Fourteen", "Fifteen", "Sixteen", "Seventeen", "Eighteen", "Nineteen"],
+    "tens": ["", "", "Twenty", "Thirty", "Forty", "Fifty", "Sixty", "Seventy", "Eighty", "Ninety"],
+    "hundred": "Hundred",
+    "thousand": "Thousand",
+    "lakh": "Lakh",
+    "crore": "Crore",
+    "rupee": "Rupees",
+    "rupee_singular": "Rupees",
+    "paisa": "Paise",
+    "paisa_singular": "Paise",
+    "and": "and",
+    "only": "Only",
+    "minus": "Minus"
+  },
+  "hi": {
+    "position": "suffix",
+    "below_100": ["शून्य", "एक", "दो", "तीन", "चार", "पाँच", "छह", "सात", "आठ", "नौ",
+      "दस", "ग्यारह", "बारह", "तेरह", "चौदह", "पंद्रह", "सोलह", "सत्रह", "अठारह", "उन्नीस",
+      "बीस", "इक्कीस", "बाईस", "तेईस", "चौबीस", "पच्चीस", "छब्बीस", "सत्ताईस", "अट्ठाईस", "उनतीस",
+      "तीस", "इकतीस", "बत्तीस", "तैंतीस", "चौंतीस", "पैंतीस", "छत्तीस", "सैंतीस", "अड़तीस", "उनतालीस",
+      "चालीस", "इकतालीस", "बयालीस", "तैंतालीस", "चवालीस", "पैंतालीस", "छियालीस", "सैंतालीस", "अड़तालीस", "उनचास",
+      "पचास", "इक्यावन", "बावन", "तिरपन", "चौवन", "पचपन", "छप्पन", "सत्तावन", "अट्ठावन", "उनसठ",
+      "साठ", "इकसठ", "बासठ", "तिरसठ", "चौंसठ", "पैंसठ", "छियासठ", "सड़सठ", "अड़सठ", "उनहत्तर",
+      "सत्तर", "इकहत्तर", "बहत्तर", "तिहत्तर", "चौहत्तर", "पचहत्तर", "छिहत्तर", "सतहत्तर", "अठहत्तर", "उन्यासी",
+      "अस्सी", "इक्यासी", "बयासी", "तिरासी", "चौरासी", "पचासी", "छियासी", "सत्तासी", "अट्ठासी", "नवासी",
+      "नब्बे", "इक्यानबे", "बानबे", "तिरानबे", "चौरानबे", "पंचानबे", "छियानबे", "सत्तानबे", "अट्ठानबे", "निन्यानबे"],
+    "hundred": "सौ",
+    "thousand": "हज़ार",
+    "lakh": "लाख",
+    "crore": "करोड़",
+    "rupee": "रुपये",
+    "rupee_singular": "रुपया",
+    "paisa": "पैसे",
+    "paisa_singular": "पैसा",
+    "and": "और",
+    "only": "मात्र",
+    "minus": "ऋण"
+  },
+  "short_units": [
+    {"value": 10000000, "short": "Cr", "long": "Crore", "hi": "करोड़", "aliases": ["cr", "crore", "crores", "cror"]},
+    {"value": 100000, "short": "L", "long": "Lakh", "hi": "लाख", "aliases": ["l", "lakh", "lakhs", "lac", "lacs", "lk"]},
+    {"value": 1000, "short": "K", "long": "Thousand", "hi": "हज़ार", "aliases": ["k", "thousand", "thousands"]}
+  ]
+}

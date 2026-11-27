@@ -1,0 +1,22 @@
+{
+  "name": "rupee-words-india",
+  "version": "0.1.0",
+  "description": "Indian-style amount in words (Rupees One Lakh ... Only), 12,34,567.89 grouping, lakh/crore short forms, Hindi output.",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "files": ["src"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": ["rupee", "inr", "amount-in-words", "lakh", "crore", "india", "hindi", "cheque", "invoice"],
+  "author": "Himanshu Dhyani",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rihu20/rupee-words.git",
+    "directory": "js"
+  }
+}

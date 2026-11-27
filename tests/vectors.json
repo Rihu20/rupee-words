@@ -1,0 +1,52 @@
+{
+  "_comment": "Shared test vectors used by BOTH the Python tests and the JS tests (js/test). Add a case here and both implementations are tested.",
+  "words": [
+    {"amount": "0", "en": "Rupees Zero Only", "hi": "शून्य रुपये मात्र", "inr": "0.00"},
+    {"amount": "1", "en": "Rupees One Only", "hi": "एक रुपया मात्र", "inr": "1.00"},
+    {"amount": 120000.5, "en": "Rupees One Lakh Twenty Thousand and Paise Fifty Only", "hi": "एक लाख बीस हज़ार रुपये और पचास पैसे मात्र", "inr": "1,20,000.50"},
+    {"amount": "1234567.89", "en": "Rupees Twelve Lakh Thirty Four Thousand Five Hundred Sixty Seven and Paise Eighty Nine Only", "hi": "बारह लाख चौंतीस हज़ार पाँच सौ सड़सठ रुपये और नवासी पैसे मात्र", "inr": "12,34,567.89"},
+    {"amount": "0.75", "en": "Paise Seventy Five Only", "hi": "पचहत्तर पैसे मात्र", "inr": "0.75"},
+    {"amount": -2500, "en": "Minus Rupees Two Thousand Five Hundred Only", "hi": "ऋण दो हज़ार पाँच सौ रुपये मात्र", "inr": "-2,500.00"},
+    {"amount": 1.005, "en": "Rupees One and Paise One Only", "hi": "एक रुपया और एक पैसा मात्र", "inr": "1.01"},
+    {"amount": 99.999, "en": "Rupees One Hundred Only", "hi": "एक सौ रुपये मात्र", "inr": "100.00"},
+    {"amount": "10000000", "en": "Rupees One Crore Only", "hi": "एक करोड़ रुपये मात्र", "inr": "1,00,00,000.00"},
+    {"amount": "123456789012", "en": "Rupees Twelve Thousand Three Hundred Forty Five Crore Sixty Seven Lakh Eighty Nine Thousand Twelve Only", "hi": "बारह हज़ार तीन सौ पैंतालीस करोड़ सड़सठ लाख नवासी हज़ार बारह रुपये मात्र", "inr": "1,23,45,67,89,012.00"},
+    {"amount": "101", "en": "Rupees One Hundred One Only", "hi": "एक सौ एक रुपये मात्र", "inr": "101.00"},
+    {"amount": "100000", "en": "Rupees One Lakh Only", "hi": "एक लाख रुपये मात्र", "inr": "1,00,000.00"},
+    {"amount": "₹ 1,23,456.7", "en": "Rupees One Lakh Twenty Three Thousand Four Hundred Fifty Six and Paise Seventy Only", "hi": "एक लाख तेईस हज़ार चार सौ छप्पन रुपये और सत्तर पैसे मात्र", "inr": "1,23,456.70"},
+    {"amount": "-0.004", "en": "Rupees Zero Only", "hi": "शून्य रुपये मात्र", "inr": "0.00"},
+    {"amount": "999", "en": "Rupees Nine Hundred Ninety Nine Only", "hi": "नौ सौ निन्यानबे रुपये मात्र", "inr": "999.00"},
+    {"amount": "1e-7", "en": "Rupees Zero Only", "hi": "शून्य रुपये मात्र", "inr": "0.00"},
+    {"amount": "Rs. 5,00,011.01", "en": "Rupees Five Lakh Eleven and Paise One Only", "hi": "पाँच लाख ग्यारह रुपये और एक पैसा मात्र", "inr": "5,00,011.01"},
+    {"amount": "-1.005", "en": "Minus Rupees One and Paise One Only", "hi": "ऋण एक रुपया और एक पैसा मात्र", "inr": "-1.01"},
+    {"amount": "1e5", "en": "Rupees One Lakh Only", "hi": "एक लाख रुपये मात्र", "inr": "1,00,000.00"}
+  ],
+  "zero_rupees": [
+    {"amount": "0.50", "en": "Rupees Zero and Paise Fifty Only", "hi": "शून्य रुपये और पचास पैसे मात्र"},
+    {"amount": "0.01", "en": "Rupees Zero and Paise One Only", "hi": "शून्य रुपये और एक पैसा मात्र"},
+    {"amount": "-0.75", "en": "Minus Rupees Zero and Paise Seventy Five Only", "hi": "ऋण शून्य रुपये और पचहत्तर पैसे मात्र"},
+    {"amount": "0", "en": "Rupees Zero Only", "hi": "शून्य रुपये मात्र"},
+    {"amount": "12.50", "en": "Rupees Twelve and Paise Fifty Only", "hi": "बारह रुपये और पचास पैसे मात्र"}
+  ],
+  "short": [
+    {"amount": 12500000, "short": "1.25 Cr", "long": "1.25 Crore", "hi": "1.25 करोड़"},
+    {"amount": 150000, "short": "1.5 L", "long": "1.5 Lakh", "hi": "1.5 लाख"},
+    {"amount": 45000, "short": "45 K", "long": "45 Thousand", "hi": "45 हज़ार"},
+    {"amount": 999, "short": "999", "long": "999", "hi": "999"},
+    {"amount": "1234567", "short": "12.35 L", "long": "12.35 Lakh", "hi": "12.35 लाख"},
+    {"amount": 9999999, "short": "1 Cr", "long": "1 Crore", "hi": "1 करोड़"},
+    {"amount": 99999, "short": "1 L", "long": "1 Lakh", "hi": "1 लाख"},
+    {"amount": -2500000, "short": "-25 L", "long": "-25 Lakh", "hi": "-25 लाख"},
+    {"amount": 1000000000, "short": "100 Cr", "long": "100 Crore", "hi": "100 करोड़"},
+    {"amount": "12.345", "short": "12.35", "long": "12.35", "hi": "12.35"}
+  ],
+  "parse": [
+    {"text": "1.25 Cr", "value": "12500000"},
+    {"text": "15 lakh", "value": "1500000"},
+    {"text": "2.5L", "value": "250000"},
+    {"text": "45k", "value": "45000"},
+    {"text": "3 lacs", "value": "300000"},
+    {"text": "1,500", "value": "1500"},
+    {"text": "2 करोड़", "value": "20000000"}
+  ]
+}
